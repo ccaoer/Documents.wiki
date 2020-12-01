@@ -50,6 +50,6 @@ public class TestCarService {
 
 ```
 ### 参考
-[java动态代理实现与原理详细分析](https://www.cnblogs.com/gonjan-blog/p/6685611.html)
-[JAVA动态代理和方法拦截（使用CGLib实现AOP、方法拦截、委托）](https://www.cnblogs.com/starcrm/p/5885181.html)
-[CGLib动态代理](https://www.cnblogs.com/wyq1995/p/10945034.html)
+- [java动态代理实现与原理详细分析](https://www.cnblogs.com/gonjan-blog/p/6685611.html)
+- [JAVA动态代理和方法拦截（使用CGLib实现AOP、方法拦截、委托）](https://www.cnblogs.com/starcrm/p/5885181.html)
+- [CGLib动态代理](https://www.cnblogs.com/wyq1995/p/10945034.html)
